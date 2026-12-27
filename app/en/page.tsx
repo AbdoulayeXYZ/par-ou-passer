@@ -3,9 +3,16 @@ import Link from 'next/link';
 import { Explorer } from '../../components/Explorer.tsx';
 import { COPY } from '../../lib/copy.ts';
 
+const TITLE = 'Which way? Dakar’s BRT and airport train';
+const DESCRIPTION = 'Find your way on Dakar’s BRT and TER, from Guédiawaye to the airport, or ask your own AI.';
+
 export const metadata: Metadata = {
-  title: 'Which way? Dakar’s BRT and airport train',
-  description: 'Find your way on Dakar’s BRT and TER, from Guédiawaye to the airport, or ask your own AI.',
+  title: TITLE,
+  description: DESCRIPTION,
+  openGraph: {
+    title: TITLE, description: DESCRIPTION, siteName: 'Par où passer ?', locale: 'en', type: 'website',
+    images: ['/opengraph-image.png'],
+  },
 };
 
 export default function EnglishHome() {
