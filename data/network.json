@@ -1,0 +1,1438 @@
+{
+ "source": {
+  "data": "© OpenStreetMap contributors, ODbL",
+  "snapshot": "2026-12-27T11:03:58Z"
+ },
+ "lines": [
+  {
+   "id": "BRT",
+   "name": "SunuBRT, ligne B1",
+   "stations": [
+    {
+     "id": "brt-prefecture-de-guediawaye",
+     "name": "Préfecture de Guédiawaye",
+     "line": "BRT",
+     "lat": 14.77218,
+     "lon": -17.38724,
+     "aliases": [
+      "Guédiawaye"
+     ]
+    },
+    {
+     "id": "brt-gueule-tapee",
+     "name": "Gueule Tapée",
+     "line": "BRT",
+     "lat": 14.77582,
+     "lon": -17.39251,
+     "aliases": [
+      "Gueule Tapée Guédiawaye"
+     ]
+    },
+    {
+     "id": "brt-golf-nord",
+     "name": "Golf Nord",
+     "line": "BRT",
+     "lat": 14.77621,
+     "lon": -17.39881,
+     "aliases": []
+    },
+    {
+     "id": "brt-fith-mith",
+     "name": "Fith Mith",
+     "line": "BRT",
+     "lat": 14.77528,
+     "lon": -17.40596,
+     "aliases": []
+    },
+    {
+     "id": "brt-dalal-jamm",
+     "name": "Dalal Jamm",
+     "line": "BRT",
+     "lat": 14.77159,
+     "lon": -17.40835,
+     "aliases": [
+      "Hôpital Dalal Jamm"
+     ]
+    },
+    {
+     "id": "brt-golf-sud",
+     "name": "Golf Sud",
+     "line": "BRT",
+     "lat": 14.7673,
+     "lon": -17.41379,
+     "aliases": []
+    },
+    {
+     "id": "brt-ndingala",
+     "name": "Ndingala",
+     "line": "BRT",
+     "lat": 14.76447,
+     "lon": -17.42009,
+     "aliases": []
+    },
+    {
+     "id": "brt-parcelles",
+     "name": "Parcelles",
+     "line": "BRT",
+     "lat": 14.76242,
+     "lon": -17.42464,
+     "aliases": [
+      "Parcelles Assainies"
+     ]
+    },
+    {
+     "id": "brt-croisement-22",
+     "name": "Croisement 22",
+     "line": "BRT",
+     "lat": 14.75369,
+     "lon": -17.43366,
+     "aliases": []
+    },
+    {
+     "id": "brt-police-des-parcelles",
+     "name": "Police des Parcelles",
+     "line": "BRT",
+     "lat": 14.7509,
+     "lon": -17.43921,
+     "aliases": []
+    },
+    {
+     "id": "brt-grand-medine",
+     "name": "Grand Médine",
+     "line": "BRT",
+     "lat": 14.74781,
+     "lon": -17.44466,
+     "aliases": []
+    },
+    {
+     "id": "brt-cardinal-hyacinthe-thiandoum",
+     "name": "Cardinal Hyacinthe Thiandoum",
+     "line": "BRT",
+     "lat": 14.7413,
+     "lon": -17.45167,
+     "aliases": [
+      "Cardinal Thiandoum"
+     ]
+    },
+    {
+     "id": "brt-scat-urbam",
+     "name": "Scat Urbam",
+     "line": "BRT",
+     "lat": 14.73697,
+     "lon": -17.45519,
+     "aliases": []
+    },
+    {
+     "id": "brt-khar-yalla",
+     "name": "Khar Yalla",
+     "line": "BRT",
+     "lat": 14.7328,
+     "lon": -17.45631,
+     "aliases": []
+    },
+    {
+     "id": "brt-liberte-6",
+     "name": "Liberté 6",
+     "line": "BRT",
+     "lat": 14.726,
+     "lon": -17.45943,
+     "aliases": []
+    },
+    {
+     "id": "brt-liberte-5",
+     "name": "Liberté 5",
+     "line": "BRT",
+     "lat": 14.72074,
+     "lon": -17.46426,
+     "aliases": []
+    },
+    {
+     "id": "brt-sacre-coeur",
+     "name": "Sacré-Cœur",
+     "line": "BRT",
+     "lat": 14.71695,
+     "lon": -17.46649,
+     "aliases": []
+    },
+    {
+     "id": "brt-liberte-1",
+     "name": "Liberté 1",
+     "line": "BRT",
+     "lat": 14.70962,
+     "lon": -17.46218,
+     "aliases": []
+    },
+    {
+     "id": "brt-grand-dakar",
+     "name": "Grand Dakar",
+     "line": "BRT",
+     "lat": 14.70471,
+     "lon": -17.458,
+     "aliases": []
+    },
+    {
+     "id": "brt-dial-diop",
+     "name": "Dial Diop",
+     "line": "BRT",
+     "lat": 14.69909,
+     "lon": -17.45324,
+     "aliases": []
+    },
+    {
+     "id": "brt-place-de-la-nation",
+     "name": "Place de la Nation",
+     "line": "BRT",
+     "lat": 14.69583,
+     "lon": -17.45032,
+     "aliases": [
+      "Place de l'Obélisque",
+      "Obélisque"
+     ]
+    },
+    {
+     "id": "brt-grande-mosquee",
+     "name": "Grande Mosquée",
+     "line": "BRT",
+     "lat": 14.68249,
+     "lon": -17.44426,
+     "aliases": []
+    },
+    {
+     "id": "brt-papa-gueye-fall",
+     "name": "Papa Gueye Fall",
+     "line": "BRT",
+     "lat": 14.67643,
+     "lon": -17.44109,
+     "aliases": [
+      "Petersen",
+      "Gare Petersen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TER",
+   "name": "Train Express Régional",
+   "stations": [
+    {
+     "id": "ter-dakar",
+     "name": "Dakar",
+     "line": "TER",
+     "lat": 14.67639,
+     "lon": -17.43366,
+     "aliases": [
+      "Gare de Dakar",
+      "Gare TER de Dakar"
+     ]
+    },
+    {
+     "id": "ter-colobane",
+     "name": "Colobane",
+     "line": "TER",
+     "lat": 14.70043,
+     "lon": -17.44165,
+     "aliases": []
+    },
+    {
+     "id": "ter-hann",
+     "name": "Hann",
+     "line": "TER",
+     "lat": 14.72218,
+     "lon": -17.43203,
+     "aliases": []
+    },
+    {
+     "id": "ter-dalifort",
+     "name": "Dalifort",
+     "line": "TER",
+     "lat": 14.73428,
+     "lon": -17.41895,
+     "aliases": []
+    },
+    {
+     "id": "ter-baux-maraichers",
+     "name": "Baux Maraîchers",
+     "line": "TER",
+     "lat": 14.73973,
+     "lon": -17.40353,
+     "aliases": [
+      "Beaux Maraîchers",
+      "Gare routière Baux Maraîchers"
+     ]
+    },
+    {
+     "id": "ter-pikine",
+     "name": "Pikine",
+     "line": "TER",
+     "lat": 14.74992,
+     "lon": -17.39164,
+     "aliases": []
+    },
+    {
+     "id": "ter-thiaroye",
+     "name": "Thiaroye",
+     "line": "TER",
+     "lat": 14.75879,
+     "lon": -17.38027,
+     "aliases": []
+    },
+    {
+     "id": "ter-yeumbeul",
+     "name": "Yeumbeul",
+     "line": "TER",
+     "lat": 14.76491,
+     "lon": -17.35653,
+     "aliases": []
+    },
+    {
+     "id": "ter-keur-mbaye-fall",
+     "name": "Keur Mbaye Fall",
+     "line": "TER",
+     "lat": 14.74386,
+     "lon": -17.31369,
+     "aliases": [
+      "Mbao"
+     ]
+    },
+    {
+     "id": "ter-pnr",
+     "name": "PNR",
+     "line": "TER",
+     "lat": 14.72319,
+     "lon": -17.28398,
+     "aliases": []
+    },
+    {
+     "id": "ter-rufisque",
+     "name": "Rufisque",
+     "line": "TER",
+     "lat": 14.71598,
+     "lon": -17.27004,
+     "aliases": []
+    },
+    {
+     "id": "ter-bargny",
+     "name": "Bargny",
+     "line": "TER",
+     "lat": 14.69819,
+     "lon": -17.22917,
+     "aliases": []
+    },
+    {
+     "id": "ter-diamniadio",
+     "name": "Diamniadio",
+     "line": "TER",
+     "lat": 14.71612,
+     "lon": -17.19851,
+     "aliases": []
+    },
+    {
+     "id": "ter-aibd",
+     "name": "AIBD",
+     "line": "TER",
+     "lat": 14.67333,
+     "lon": -17.06432,
+     "aliases": [
+      "Aéroport",
+      "Airport",
+      "Aéroport Blaise Diagne",
+      "Aéroport international Blaise Diagne",
+      "Blaise Diagne"
+     ]
+    }
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Almadies",
+   "kind": "quartier",
+   "lat": 14.74419,
+   "lon": -17.51753,
+   "aliases": []
+  },
+  {
+   "name": "Almadies 2",
+   "kind": "quartier",
+   "lat": 14.75093,
+   "lon": -17.2783,
+   "aliases": []
+  },
+  {
+   "name": "Amitié",
+   "kind": "quartier",
+   "lat": 14.70301,
+   "lon": -17.45869,
+   "aliases": []
+  },
+  {
+   "name": "Amitié 1",
+   "kind": "quartier",
+   "lat": 14.70038,
+   "lon": -17.45791,
+   "aliases": []
+  },
+  {
+   "name": "Amitié 2",
+   "kind": "quartier",
+   "lat": 14.70396,
+   "lon": -17.4593,
+   "aliases": []
+  },
+  {
+   "name": "Arafat",
+   "kind": "quartier",
+   "lat": 14.73784,
+   "lon": -17.45325,
+   "aliases": []
+  },
+  {
+   "name": "Bambylor",
+   "kind": "ville",
+   "lat": 14.80391,
+   "lon": -17.18404,
+   "aliases": []
+  },
+  {
+   "name": "Bargny",
+   "kind": "ville",
+   "lat": 14.69383,
+   "lon": -17.22974,
+   "aliases": []
+  },
+  {
+   "name": "Bel Air",
+   "kind": "quartier",
+   "lat": 14.70222,
+   "lon": -17.42847,
+   "aliases": []
+  },
+  {
+   "name": "Biscuiterie",
+   "kind": "quartier",
+   "lat": 14.70945,
+   "lon": -17.44983,
+   "aliases": []
+  },
+  {
+   "name": "Bopp",
+   "kind": "quartier",
+   "lat": 14.70363,
+   "lon": -17.44875,
+   "aliases": []
+  },
+  {
+   "name": "Cambérène",
+   "kind": "quartier",
+   "lat": 14.771,
+   "lon": -17.4237,
+   "aliases": []
+  },
+  {
+   "name": "Camille Basse",
+   "kind": "quartier",
+   "lat": 14.75975,
+   "lon": -17.30177,
+   "aliases": []
+  },
+  {
+   "name": "Castor",
+   "kind": "quartier",
+   "lat": 14.72556,
+   "lon": -17.44886,
+   "aliases": []
+  },
+  {
+   "name": "Cité Aliou Sow",
+   "kind": "quartier",
+   "lat": 14.77162,
+   "lon": -17.41391,
+   "aliases": []
+  },
+  {
+   "name": "Cité Avion",
+   "kind": "quartier",
+   "lat": 14.72223,
+   "lon": -17.48069,
+   "aliases": []
+  },
+  {
+   "name": "Cité Biagui 2",
+   "kind": "quartier",
+   "lat": 14.78702,
+   "lon": -17.38081,
+   "aliases": []
+  },
+  {
+   "name": "Cité Douane",
+   "kind": "quartier",
+   "lat": 14.70199,
+   "lon": -17.44463,
+   "aliases": []
+  },
+  {
+   "name": "Cité Doudou Basse",
+   "kind": "quartier",
+   "lat": 14.76501,
+   "lon": -17.22972,
+   "aliases": []
+  },
+  {
+   "name": "Cité Gendarmerie",
+   "kind": "quartier",
+   "lat": 14.76513,
+   "lon": -17.27835,
+   "aliases": []
+  },
+  {
+   "name": "Cité Marine",
+   "kind": "quartier",
+   "lat": 14.73119,
+   "lon": -17.45522,
+   "aliases": []
+  },
+  {
+   "name": "Cité Millionnaire",
+   "kind": "quartier",
+   "lat": 14.74008,
+   "lon": -17.45009,
+   "aliases": []
+  },
+  {
+   "name": "Cité Port",
+   "kind": "quartier",
+   "lat": 14.70111,
+   "lon": -17.4466,
+   "aliases": []
+  },
+  {
+   "name": "Cité Sidak",
+   "kind": "quartier",
+   "lat": 14.73553,
+   "lon": -17.31463,
+   "aliases": []
+  },
+  {
+   "name": "Cité Sococim",
+   "kind": "village",
+   "lat": 14.74153,
+   "lon": -17.25712,
+   "aliases": []
+  },
+  {
+   "name": "Cité SOFRACO",
+   "kind": "quartier",
+   "lat": 14.7877,
+   "lon": -17.37852,
+   "aliases": []
+  },
+  {
+   "name": "Cité Total",
+   "kind": "quartier",
+   "lat": 14.77024,
+   "lon": -17.2271,
+   "aliases": []
+  },
+  {
+   "name": "Colobane",
+   "kind": "quartier",
+   "lat": 14.69512,
+   "lon": -17.44543,
+   "aliases": []
+  },
+  {
+   "name": "Dakar Arena",
+   "kind": "stade",
+   "lat": 14.73374,
+   "lon": -17.21262,
+   "aliases": [
+    "Arena de Diamniadio"
+   ]
+  },
+  {
+   "name": "Dakar-Plateau",
+   "kind": "quartier",
+   "lat": 14.66732,
+   "lon": -17.43797,
+   "aliases": [
+    "Plateau",
+    "Centre-ville",
+    "Downtown",
+    "Centre ville de Dakar"
+   ]
+  },
+  {
+   "name": "Dalifort",
+   "kind": "quartier",
+   "lat": 14.74173,
+   "lon": -17.41722,
+   "aliases": []
+  },
+  {
+   "name": "Derklé",
+   "kind": "quartier",
+   "lat": 14.72531,
+   "lon": -17.45396,
+   "aliases": []
+  },
+  {
+   "name": "Diamaguène-Sicap Mbao",
+   "kind": "ville",
+   "lat": 14.75606,
+   "lon": -17.35159,
+   "aliases": []
+  },
+  {
+   "name": "Diamniadio",
+   "kind": "ville",
+   "lat": 14.72022,
+   "lon": -17.18424,
+   "aliases": []
+  },
+  {
+   "name": "Diass",
+   "kind": "village",
+   "lat": 14.6416,
+   "lon": -17.08426,
+   "aliases": []
+  },
+  {
+   "name": "Dieuppeul-Derklé",
+   "kind": "quartier",
+   "lat": 14.71981,
+   "lon": -17.45323,
+   "aliases": []
+  },
+  {
+   "name": "Djida Thiaroye Kaw",
+   "kind": "quartier",
+   "lat": 14.76527,
+   "lon": -17.383,
+   "aliases": []
+  },
+  {
+   "name": "Dougar AITHIA",
+   "kind": "quartier",
+   "lat": 14.71139,
+   "lon": -17.15988,
+   "aliases": []
+  },
+  {
+   "name": "Dougard peulh",
+   "kind": "village",
+   "lat": 14.71524,
+   "lon": -17.15853,
+   "aliases": []
+  },
+  {
+   "name": "Fann",
+   "kind": "quartier",
+   "lat": 14.69079,
+   "lon": -17.46656,
+   "aliases": []
+  },
+  {
+   "name": "Fann Hock",
+   "kind": "quartier",
+   "lat": 14.68014,
+   "lon": -17.46281,
+   "aliases": []
+  },
+  {
+   "name": "Fann Mermoz",
+   "kind": "quartier",
+   "lat": 14.70058,
+   "lon": -17.4727,
+   "aliases": []
+  },
+  {
+   "name": "Fann Résidence",
+   "kind": "quartier",
+   "lat": 14.68973,
+   "lon": -17.47086,
+   "aliases": []
+  },
+  {
+   "name": "Fann-Point E-Amitié",
+   "kind": "quartier",
+   "lat": 14.69403,
+   "lon": -17.46213,
+   "aliases": [
+    "Fann Point E Amitié"
+   ]
+  },
+  {
+   "name": "Fass Delorme",
+   "kind": "quartier",
+   "lat": 14.69084,
+   "lon": -17.45397,
+   "aliases": []
+  },
+  {
+   "name": "Gibraltar",
+   "kind": "quartier",
+   "lat": 14.68689,
+   "lon": -17.44455,
+   "aliases": []
+  },
+  {
+   "name": "Gorée",
+   "kind": "quartier",
+   "lat": 14.66641,
+   "lon": -17.39828,
+   "aliases": []
+  },
+  {
+   "name": "Gorom 2",
+   "kind": "ville",
+   "lat": 14.81114,
+   "lon": -17.17098,
+   "aliases": []
+  },
+  {
+   "name": "Gouye Sor",
+   "kind": "quartier",
+   "lat": 14.71913,
+   "lon": -17.48751,
+   "aliases": []
+  },
+  {
+   "name": "Grand Yoff",
+   "kind": "quartier",
+   "lat": 14.73668,
+   "lon": -17.45281,
+   "aliases": []
+  },
+  {
+   "name": "Grand-Dakar",
+   "kind": "quartier",
+   "lat": 14.70546,
+   "lon": -17.45411,
+   "aliases": []
+  },
+  {
+   "name": "Guédiawaye",
+   "kind": "ville",
+   "lat": 14.77712,
+   "lon": -17.39007,
+   "aliases": []
+  },
+  {
+   "name": "Gueule Tapée",
+   "kind": "quartier",
+   "lat": 14.68287,
+   "lon": -17.45728,
+   "aliases": []
+  },
+  {
+   "name": "Gueule Tapée-Fass-Colobane",
+   "kind": "quartier",
+   "lat": 14.68828,
+   "lon": -17.45537,
+   "aliases": []
+  },
+  {
+   "name": "Guinaw Rail Sud",
+   "kind": "village",
+   "lat": 14.74816,
+   "lon": -17.38364,
+   "aliases": []
+  },
+  {
+   "name": "Hamo 6",
+   "kind": "quartier",
+   "lat": 14.78495,
+   "lon": -17.38423,
+   "aliases": []
+  },
+  {
+   "name": "Hann Bel-Air",
+   "kind": "quartier",
+   "lat": 14.71564,
+   "lon": -17.43556,
+   "aliases": []
+  },
+  {
+   "name": "Hann Equip",
+   "kind": "quartier",
+   "lat": 14.71957,
+   "lon": -17.43572,
+   "aliases": []
+  },
+  {
+   "name": "Hann Marinas",
+   "kind": "quartier",
+   "lat": 14.70799,
+   "lon": -17.42947,
+   "aliases": []
+  },
+  {
+   "name": "Hann Maristes 1",
+   "kind": "quartier",
+   "lat": 14.73745,
+   "lon": -17.42655,
+   "aliases": []
+  },
+  {
+   "name": "HLM",
+   "kind": "quartier",
+   "lat": 14.71007,
+   "lon": -17.44418,
+   "aliases": []
+  },
+  {
+   "name": "HLM 2",
+   "kind": "quartier",
+   "lat": 14.71399,
+   "lon": -17.4444,
+   "aliases": []
+  },
+  {
+   "name": "HLM 3",
+   "kind": "quartier",
+   "lat": 14.71178,
+   "lon": -17.44436,
+   "aliases": []
+  },
+  {
+   "name": "HLM 4",
+   "kind": "quartier",
+   "lat": 14.70912,
+   "lon": -17.44424,
+   "aliases": []
+  },
+  {
+   "name": "HLM 5",
+   "kind": "quartier",
+   "lat": 14.70703,
+   "lon": -17.44449,
+   "aliases": []
+  },
+  {
+   "name": "HLM 6",
+   "kind": "quartier",
+   "lat": 14.70461,
+   "lon": -17.44591,
+   "aliases": []
+  },
+  {
+   "name": "HLM Fass",
+   "kind": "quartier",
+   "lat": 14.69586,
+   "lon": -17.45096,
+   "aliases": []
+  },
+  {
+   "name": "HLM Grand Yoff",
+   "kind": "quartier",
+   "lat": 14.74215,
+   "lon": -17.45602,
+   "aliases": []
+  },
+  {
+   "name": "HLM Nimzatt",
+   "kind": "quartier",
+   "lat": 14.69724,
+   "lon": -17.44316,
+   "aliases": []
+  },
+  {
+   "name": "Hôpital de Fann",
+   "kind": "hôpital",
+   "lat": 14.69322,
+   "lon": -17.46657,
+   "aliases": [
+    "CHU de Fann"
+   ]
+  },
+  {
+   "name": "Hôpital de Pikine",
+   "kind": "hôpital",
+   "lat": 14.75415,
+   "lon": -17.37546,
+   "aliases": []
+  },
+  {
+   "name": "Hôpital Général de Grand Yoff",
+   "kind": "hôpital",
+   "lat": 14.73182,
+   "lon": -17.44484,
+   "aliases": [
+    "HOGGY",
+    "Idrissa Pouye"
+   ]
+  },
+  {
+   "name": "Hôpital Principal",
+   "kind": "hôpital",
+   "lat": 14.66128,
+   "lon": -17.43479,
+   "aliases": [
+    "Principal"
+   ]
+  },
+  {
+   "name": "Jaxaay",
+   "kind": "ville",
+   "lat": 14.77057,
+   "lon": -17.28237,
+   "aliases": []
+  },
+  {
+   "name": "Keur Dali Cissé",
+   "kind": "village",
+   "lat": 14.72154,
+   "lon": -17.07666,
+   "aliases": []
+  },
+  {
+   "name": "Keur Damel",
+   "kind": "quartier",
+   "lat": 14.75006,
+   "lon": -17.4552,
+   "aliases": []
+  },
+  {
+   "name": "Keur Douka Sissé",
+   "kind": "village",
+   "lat": 14.71157,
+   "lon": -17.08353,
+   "aliases": []
+  },
+  {
+   "name": "Keur Massar",
+   "kind": "ville",
+   "lat": 14.78226,
+   "lon": -17.3112,
+   "aliases": []
+  },
+  {
+   "name": "Keur Ndiaye Lo",
+   "kind": "village",
+   "lat": 14.74311,
+   "lon": -17.24378,
+   "aliases": []
+  },
+  {
+   "name": "Keur Souleymane Tiakoum",
+   "kind": "village",
+   "lat": 14.71336,
+   "lon": -17.08218,
+   "aliases": []
+  },
+  {
+   "name": "Khar Yalla",
+   "kind": "quartier",
+   "lat": 14.72867,
+   "lon": -17.45107,
+   "aliases": []
+  },
+  {
+   "name": "Kounoune",
+   "kind": "village",
+   "lat": 14.75308,
+   "lon": -17.25411,
+   "aliases": []
+  },
+  {
+   "name": "Landou",
+   "kind": "village",
+   "lat": 14.71961,
+   "lon": -17.08339,
+   "aliases": []
+  },
+  {
+   "name": "Lene",
+   "kind": "village",
+   "lat": 14.72196,
+   "lon": -17.05288,
+   "aliases": []
+  },
+  {
+   "name": "Liberté",
+   "kind": "quartier",
+   "lat": 14.71635,
+   "lon": -17.45293,
+   "aliases": []
+  },
+  {
+   "name": "Malika",
+   "kind": "ville",
+   "lat": 14.80148,
+   "lon": -17.3376,
+   "aliases": []
+  },
+  {
+   "name": "Mamelles",
+   "kind": "quartier",
+   "lat": 14.73116,
+   "lon": -17.5003,
+   "aliases": []
+  },
+  {
+   "name": "Marché de Colobane",
+   "kind": "marché",
+   "lat": 14.69625,
+   "lon": -17.44363,
+   "aliases": []
+  },
+  {
+   "name": "Marché de Grand Yoff",
+   "kind": "marché",
+   "lat": 14.73892,
+   "lon": -17.44883,
+   "aliases": []
+  },
+  {
+   "name": "Marché de Rufisque",
+   "kind": "marché",
+   "lat": 14.71362,
+   "lon": -17.27569,
+   "aliases": []
+  },
+  {
+   "name": "Marché HLM",
+   "kind": "marché",
+   "lat": 14.70604,
+   "lon": -17.44454,
+   "aliases": [
+    "Marché HLM 5"
+   ]
+  },
+  {
+   "name": "Marché Kermel",
+   "kind": "marché",
+   "lat": 14.67048,
+   "lon": -17.42889,
+   "aliases": [
+    "Kermel"
+   ]
+  },
+  {
+   "name": "Marché Sandaga",
+   "kind": "marché",
+   "lat": 14.66996,
+   "lon": -17.43792,
+   "aliases": [
+    "Sandaga"
+   ]
+  },
+  {
+   "name": "Marché Thiaroye",
+   "kind": "marché",
+   "lat": 14.7564,
+   "lon": -17.37922,
+   "aliases": [
+    "Marché de Thiaroye"
+   ]
+  },
+  {
+   "name": "Marché Tilène",
+   "kind": "marché",
+   "lat": 14.6817,
+   "lon": -17.44967,
+   "aliases": [
+    "Tilène"
+   ]
+  },
+  {
+   "name": "Mbao",
+   "kind": "ville",
+   "lat": 14.74154,
+   "lon": -17.32615,
+   "aliases": []
+  },
+  {
+   "name": "Mbatal",
+   "kind": "village",
+   "lat": 14.7388,
+   "lon": -17.35444,
+   "aliases": []
+  },
+  {
+   "name": "Mbounka Bambara",
+   "kind": "village",
+   "lat": 14.69384,
+   "lon": -17.16082,
+   "aliases": []
+  },
+  {
+   "name": "Médina",
+   "kind": "quartier",
+   "lat": 14.68049,
+   "lon": -17.45093,
+   "aliases": [
+    "Medina"
+   ]
+  },
+  {
+   "name": "Médina Thioub",
+   "kind": "village",
+   "lat": 14.77347,
+   "lon": -17.26569,
+   "aliases": []
+  },
+  {
+   "name": "Mermoz",
+   "kind": "quartier",
+   "lat": 14.70745,
+   "lon": -17.4744,
+   "aliases": []
+  },
+  {
+   "name": "Mermoz-Sacré-Cœur",
+   "kind": "quartier",
+   "lat": 14.70573,
+   "lon": -17.46921,
+   "aliases": []
+  },
+  {
+   "name": "Musée des Civilisations noires",
+   "kind": "musée",
+   "lat": 14.67745,
+   "lon": -17.43507,
+   "aliases": [
+    "MCN"
+   ]
+  },
+  {
+   "name": "Musée Théodore-Monod",
+   "kind": "musée",
+   "lat": 14.6637,
+   "lon": -17.43834,
+   "aliases": [
+    "Musée IFAN",
+    "Musée Théodore Monod"
+   ]
+  },
+  {
+   "name": "Ndiayenne",
+   "kind": "village",
+   "lat": 14.79048,
+   "lon": -17.34048,
+   "aliases": []
+  },
+  {
+   "name": "Ndoukhoura Peuhl",
+   "kind": "village",
+   "lat": 14.68505,
+   "lon": -17.16479,
+   "aliases": []
+  },
+  {
+   "name": "Ndoukhoura Wolof",
+   "kind": "village",
+   "lat": 14.68123,
+   "lon": -17.16736,
+   "aliases": []
+  },
+  {
+   "name": "Ngor",
+   "kind": "quartier",
+   "lat": 14.74879,
+   "lon": -17.51496,
+   "aliases": []
+  },
+  {
+   "name": "Ouagou Niayes",
+   "kind": "quartier",
+   "lat": 14.70737,
+   "lon": -17.449,
+   "aliases": []
+  },
+  {
+   "name": "Ouakam",
+   "kind": "quartier",
+   "lat": 14.72474,
+   "lon": -17.48507,
+   "aliases": []
+  },
+  {
+   "name": "Parcelles Assainies",
+   "kind": "quartier",
+   "lat": 14.75941,
+   "lon": -17.43845,
+   "aliases": []
+  },
+  {
+   "name": "Patte d'Oie",
+   "kind": "quartier",
+   "lat": 14.74649,
+   "lon": -17.44069,
+   "aliases": []
+  },
+  {
+   "name": "Pikine",
+   "kind": "ville",
+   "lat": 14.75154,
+   "lon": -17.39641,
+   "aliases": []
+  },
+  {
+   "name": "Pikine Ouest",
+   "kind": "quartier",
+   "lat": 14.75466,
+   "lon": -17.39869,
+   "aliases": []
+  },
+  {
+   "name": "Plan Jaxaay 01",
+   "kind": "quartier",
+   "lat": 14.75883,
+   "lon": -17.28697,
+   "aliases": []
+  },
+  {
+   "name": "Plan Jaxaay 02",
+   "kind": "quartier",
+   "lat": 14.77035,
+   "lon": -17.27804,
+   "aliases": []
+  },
+  {
+   "name": "Point E",
+   "kind": "quartier",
+   "lat": 14.69648,
+   "lon": -17.46418,
+   "aliases": []
+  },
+  {
+   "name": "Pout",
+   "kind": "ville",
+   "lat": 14.77022,
+   "lon": -17.06112,
+   "aliases": []
+  },
+  {
+   "name": "Rebeuss",
+   "kind": "quartier",
+   "lat": 14.67419,
+   "lon": -17.44465,
+   "aliases": []
+  },
+  {
+   "name": "Rufisque",
+   "kind": "ville",
+   "lat": 14.71642,
+   "lon": -17.27384,
+   "aliases": []
+  },
+  {
+   "name": "Rufisque Est",
+   "kind": "quartier",
+   "lat": 14.71765,
+   "lon": -17.2551,
+   "aliases": []
+  },
+  {
+   "name": "Rufisque Nord",
+   "kind": "quartier",
+   "lat": 14.72971,
+   "lon": -17.27132,
+   "aliases": []
+  },
+  {
+   "name": "Rufisque Ouest",
+   "kind": "quartier",
+   "lat": 14.74375,
+   "lon": -17.29793,
+   "aliases": []
+  },
+  {
+   "name": "Sacré Coeur",
+   "kind": "quartier",
+   "lat": 14.71146,
+   "lon": -17.46887,
+   "aliases": []
+  },
+  {
+   "name": "Sangalkam",
+   "kind": "ville",
+   "lat": 14.7793,
+   "lon": -17.22826,
+   "aliases": []
+  },
+  {
+   "name": "Sea Plaza",
+   "kind": "centre commercial",
+   "lat": 14.69366,
+   "lon": -17.47467,
+   "aliases": []
+  },
+  {
+   "name": "Sebi Ponty",
+   "kind": "village",
+   "lat": 14.74185,
+   "lon": -17.17223,
+   "aliases": []
+  },
+  {
+   "name": "Sébikotane",
+   "kind": "ville",
+   "lat": 14.74075,
+   "lon": -17.13908,
+   "aliases": []
+  },
+  {
+   "name": "Sendou",
+   "kind": "village",
+   "lat": 14.67072,
+   "lon": -17.20459,
+   "aliases": []
+  },
+  {
+   "name": "Sentenac",
+   "kind": "quartier",
+   "lat": 14.78553,
+   "lon": -17.38184,
+   "aliases": []
+  },
+  {
+   "name": "Sicap-Liberté",
+   "kind": "quartier",
+   "lat": 14.723,
+   "lon": -17.46159,
+   "aliases": []
+  },
+  {
+   "name": "Sindia",
+   "kind": "ville",
+   "lat": 14.58262,
+   "lon": -17.03483,
+   "aliases": []
+  },
+  {
+   "name": "Soowou Saloum",
+   "kind": "ville",
+   "lat": 14.68746,
+   "lon": -17.22869,
+   "aliases": []
+  },
+  {
+   "name": "Soune Sérère",
+   "kind": "village",
+   "lat": 14.70874,
+   "lon": -17.06174,
+   "aliases": []
+  },
+  {
+   "name": "Soutrack Mermoz",
+   "kind": "quartier",
+   "lat": 14.7073,
+   "lon": -17.47618,
+   "aliases": []
+  },
+  {
+   "name": "Stade Abdoulaye Wade",
+   "kind": "stade",
+   "lat": 14.73249,
+   "lon": -17.20141,
+   "aliases": [
+    "Stade du Sénégal",
+    "Stade de Diamniadio"
+   ]
+  },
+  {
+   "name": "Stade Demba Diop",
+   "kind": "stade",
+   "lat": 14.71096,
+   "lon": -17.45814,
+   "aliases": []
+  },
+  {
+   "name": "Stade Iba Mar Diop",
+   "kind": "stade",
+   "lat": 14.67941,
+   "lon": -17.44685,
+   "aliases": []
+  },
+  {
+   "name": "Stade Léopold Sédar Senghor",
+   "kind": "stade",
+   "lat": 14.74678,
+   "lon": -17.45192,
+   "aliases": [
+    "Stade LSS",
+    "Stade Senghor"
+   ]
+  },
+  {
+   "name": "Sud Foire",
+   "kind": "quartier",
+   "lat": 14.74026,
+   "lon": -17.46241,
+   "aliases": []
+  },
+  {
+   "name": "Thiaroye",
+   "kind": "ville",
+   "lat": 14.74734,
+   "lon": -17.36878,
+   "aliases": []
+  },
+  {
+   "name": "Touba Ndar Fall JUS",
+   "kind": "quartier",
+   "lat": 14.74989,
+   "lon": -17.43872,
+   "aliases": []
+  },
+  {
+   "name": "Université Amadou Mahtar Mbow",
+   "kind": "université",
+   "lat": 14.73398,
+   "lon": -17.19725,
+   "aliases": [
+    "UAM",
+    "UAM Diamniadio"
+   ]
+  },
+  {
+   "name": "Université Cheikh Anta Diop",
+   "kind": "université",
+   "lat": 14.6861,
+   "lon": -17.46418,
+   "aliases": [
+    "UCAD",
+    "Université de Dakar"
+   ]
+  },
+  {
+   "name": "Village artisanal de Soumbédioune",
+   "kind": "marché",
+   "lat": 14.6768,
+   "lon": -17.45777,
+   "aliases": [
+    "Soumbédioune"
+   ]
+  },
+  {
+   "name": "Village Grand Médine",
+   "kind": "quartier",
+   "lat": 14.7474,
+   "lon": -17.44803,
+   "aliases": []
+  },
+  {
+   "name": "Yeumbeul",
+   "kind": "ville",
+   "lat": 14.77577,
+   "lon": -17.35709,
+   "aliases": []
+  },
+  {
+   "name": "Yoff",
+   "kind": "quartier",
+   "lat": 14.76036,
+   "lon": -17.46815,
+   "aliases": []
+  },
+  {
+   "name": "Zone B",
+   "kind": "quartier",
+   "lat": 14.6994,
+   "lon": -17.45556,
+   "aliases": []
+  }
+ ]
+}
