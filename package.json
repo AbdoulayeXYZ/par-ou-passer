@@ -1,0 +1,35 @@
+{
+  "name": "par-ou-passer",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "A trip guide for Dakar's BRT and airport train. The visitor's own AI answers, from the site's MCP server.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"app/**/*.test.ts\" \"lib/**/*.test.ts\"",
+    "data": "node scripts/import-osm.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/overpass": "^6.0.1",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@tensorpass/aiconnect": "^0.1.27",
+    "@tensorpass/aiconnect-react": "^0.1.27",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "~6.0.3"
+  }
+}

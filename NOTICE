@@ -1,0 +1,9 @@
+Par où passer ?
+Copyright 2026 Abdoulaye Niasse
+
+lib/rateLimit.mjs is copied unchanged from AI Connect (https://github.com/tensorpass/aiconnect), Apache License 2.0.
+
+data/network.json and data/coast.json are derived from OpenStreetMap, © OpenStreetMap contributors, available under the
+Open Database License (https://opendatacommons.org/licenses/odbl/). See https://www.openstreetmap.org/copyright.
+
+The Overpass typeface is distributed under the SIL Open Font License 1.1.
