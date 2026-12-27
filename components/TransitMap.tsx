@@ -29,13 +29,13 @@ const LABELLED = new Set([
 const LABELLED_NARROW = new Set(['brt-prefecture-de-guediawaye', 'ter-dakar', 'ter-diamniadio', 'ter-aibd']);
 const NARROW = 600;
 // On which side of its dot a name sits, so that it stays off the lines.
-type Side = 'left' | 'above' | 'below' | 'right' | 'corner';
+type Side = 'left' | 'above' | 'below' | 'right' | 'corner' | 'under';
 // The side of its dot a name prefers. Another side is taken when that one would hide a dot or a name.
 const SIDE: Record<string, Side> = {
-  'brt-prefecture-de-guediawaye': 'above', 'ter-thiaroye': 'corner', 'ter-rufisque': 'below', 'ter-diamniadio': 'above',
+  'brt-prefecture-de-guediawaye': 'above', 'ter-thiaroye': 'under', 'ter-rufisque': 'below', 'ter-diamniadio': 'above',
   'ter-aibd': 'below', 'ter-dakar': 'below',
 };
-const SIDES: Side[] = ['left', 'right', 'corner', 'above', 'below'];
+const SIDES: Side[] = ['left', 'right', 'corner', 'under', 'above', 'below'];
 
 const FONT = 14;
 const LABEL_HEIGHT = 22;
@@ -66,21 +66,36 @@ interface Placed extends Dot {
 
 function placedAt({ text, dot }: Label, side: Side): Placed {
   const width = labelWidth(text);
-  const dx = side === 'left' ? -width - 9 : side === 'right' || side === 'corner' ? 9 : -width / 2;
-  const dy = side === 'above' ? -LABEL_HEIGHT - 10 : side === 'below' ? 11 : side === 'corner' ? 4 : -LABEL_HEIGHT / 2;
+  const dx = side === 'left' ? -width - 9 : side === 'right' || side === 'corner' ? 9 : side === 'under' ? -2 : -width / 2;
+  const dy = { above: -LABEL_HEIGHT - 10, below: 11, corner: 4, under: 22, left: -LABEL_HEIGHT / 2, right: -LABEL_HEIGHT / 2 }[side];
   return { text, width, x: dot.x + dx, y: dot.y + dy };
 }
 
-// Puts each name, in screen pixels, on the first side where it hides no dot and no earlier name and stays in view.
-function placeLabels(labels: Label[], dots: Dot[], size: Size): Placed[] {
+// Points every few pixels along a line, to see whether a name covers it.
+function alongLine(stations: Dot[]): Dot[] {
+  return stations.slice(1).flatMap((end, i) => {
+    const start = stations[i];
+    const count = Math.ceil(Math.hypot(end.x - start.x, end.y - start.y) / 5);
+    return Array.from({ length: count }, (_, k) => ({
+      x: start.x + ((end.x - start.x) * k) / count, y: start.y + ((end.y - start.y) * k) / count,
+    }));
+  });
+}
+
+const isUnder = (label: Placed, dot: Dot, margin: number) => dot.x > label.x - margin && dot.x < label.x + label.width + margin
+  && dot.y > label.y - margin && dot.y < label.y + LABEL_HEIGHT + margin;
+
+// Puts each name, in screen pixels, on the first side where it hides no dot, line or earlier name and stays in view.
+function placeLabels(labels: Label[], dots: Dot[], lines: Dot[], size: Size): Placed[] {
   const done: Placed[] = [];
   const faults = (label: Placed) => {
     const [right, bottom] = [label.x + label.width, label.y + LABEL_HEIGHT];
     const isOut = label.x < size.inset + 4 || right > size.width - 4 || label.y < 4 || bottom > size.height - 4;
-    const hidden = dots.filter((dot) => dot.x > label.x - 5 && dot.x < right + 5 && dot.y > label.y - 5 && dot.y < bottom + 5);
+    const hidden = dots.filter((dot) => isUnder(label, dot, 5));
+    const cut = lines.filter((dot) => isUnder(label, dot, 3));
     const crossed = done.filter((other) => label.x < other.x + other.width + 3 && other.x < right + 3
       && label.y < other.y + LABEL_HEIGHT + 2 && other.y < bottom + 2);
-    return Number(isOut) * 3 + hidden.length + crossed.length * 4;
+    return Number(isOut) * 3 + hidden.length + cut.length * 0.1 + crossed.length * 4;
   };
   for (const label of labels) {
     const tries = [label.side, ...SIDES.filter((side) => side !== label.side)].map((side) => placedAt(label, side));
@@ -174,6 +189,7 @@ export function TransitMap({ plan, label }: { plan: Plan | null; label: string }
       })),
     ],
     [...marked, ...offLine].map(onScreen),
+    LINES.flatMap((line) => alongLine(line.stations.map(onScreen))),
     size,
   );
 
