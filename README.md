@@ -1,5 +1,7 @@
 # Par où passer ? (Which way?)
 
+**Live: [par-ou-passer.netlify.app](https://par-ou-passer.netlify.app)**, also [in English](https://par-ou-passer.netlify.app/en)
+
 A trip guide for Dakar's two rapid lines: the BRT, and the TER, the train that reached the airport in September 2026.
 You type two places, or you ask in your own words. The answers run on the visitor's own AI account, through
 [AI Connect](https://github.com/tensorpass/aiconnect), and read the site's own MCP server.
@@ -40,7 +42,7 @@ npm run dev
 ```
 
 Open http://localhost:3000. The form works at once. The chat needs an AI account: AI Wallet in the browser, or a sign in
-to OpenRouter.
+to OpenRouter. With a TensorPass site key, each visitor also gets three free answers a day without an account.
 
 ```bash
 npm test          # search, trips, and the MCP route called with AI Connect's own client
