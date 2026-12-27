@@ -49,7 +49,7 @@ npm run typecheck
 
 ## Put it online
 
-1. Import the repository in Vercel, or run `npm run build && npm start` on a server that sets `X-Real-IP`.
+1. Import the repository in Netlify or Vercel, or run `npm run build && npm start` on a server that sets `X-Real-IP`.
 2. Create the site key: `npx @tensorpass/aiconnect site-key <your domain>`.
 3. Set `NEXT_PUBLIC_TENSORPASS_SITE_KEY` and deploy again. The page and `/.well-known/tensorpass-site.txt` both read it.
 
