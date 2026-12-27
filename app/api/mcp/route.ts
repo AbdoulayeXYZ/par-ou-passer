@@ -11,9 +11,11 @@ const MAX_BODY_BYTES = 16_384;
 // The counts live in this process. On a host that runs several copies the real limit is a little higher, which is
 // fine for tools that only read public data.
 const rateLimit = createRateLimit({ limit: 60, windowMs: 60_000 });
+// next.config.ts sets it for the host.
+const VISITOR_ADDRESS_HEADER = process.env.VISITOR_ADDRESS_HEADER ?? 'x-real-ip';
 
 export async function POST(request: Request): Promise<Response> {
-  const allowed = rateLimit(visitorAddress(request.headers, 'x-real-ip'));
+  const allowed = rateLimit(visitorAddress(request.headers, VISITOR_ADDRESS_HEADER));
   if (!allowed.ok) {
     return tooManyRequests(allowed.retryAfterSeconds);
   }
